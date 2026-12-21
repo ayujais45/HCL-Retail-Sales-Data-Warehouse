@@ -1,0 +1,36 @@
+
+RETAIL SALES DATA WAREHOUSE
+DATA CLEANING SUMMARY
+=============================================
+
+CUSTOMERS
+Original rows: 103
+Cleaned rows: 100
+
+PRODUCTS
+Original rows: 52
+Valid rows: 49
+Rejected rows: 1
+
+STORES
+Original rows: 16
+Cleaned rows: 15
+
+SALES
+Original rows: 1005
+Rows after exact duplicate removal: 1000
+Valid rows: 970
+Rejected rows: 30
+
+NET SALES FORMULA
+Net Sales = (Quantity * Unit Price) - Discount
+
+OUTPUT FILES
+data/cleaned/customers_cleaned.csv
+data/cleaned/products_cleaned.csv
+data/cleaned/stores_cleaned.csv
+data/cleaned/sales_cleaned.csv
+
+REJECTED FILES
+data/rejected/rejected_products.csv
+data/rejected/rejected_sales.csv

@@ -1,0 +1,152 @@
+
+==================================================
+DATASET: Customers
+Rows: 103
+Columns: 6
+Column names: ['customer_id', 'customer_name', 'Email', 'City', 'State', 'registration_date']
+
+Data types:
+customer_id          str
+customer_name        str
+Email                str
+City                 str
+State                str
+registration_date    str
+dtype: object
+
+Missing values:
+customer_id          0
+customer_name        0
+Email                1
+City                 0
+State                1
+registration_date    0
+dtype: int64
+Duplicate rows: 3
+
+Statistical summary:
+       customer_id  ... registration_date
+count          103  ...               103
+unique         100  ...                96
+top          C0005  ...        2022-07-29
+freq             2  ...                 3
+
+[4 rows x 6 columns]
+
+==================================================
+DATASET: Products
+Rows: 52
+Columns: 5
+Column names: ['product_id', 'product_name', 'category', 'unit_price', 'supplier_name']
+
+Data types:
+product_id         str
+product_name       str
+category           str
+unit_price       int64
+supplier_name      str
+dtype: object
+
+Missing values:
+product_id       0
+product_name     1
+category         1
+unit_price       0
+supplier_name    0
+dtype: int64
+Duplicate rows: 2
+
+Statistical summary:
+       product_id  ... supplier_name
+count          52  ...            52
+unique         50  ...            19
+top          P003  ...      SoundHub
+freq            2  ...             5
+mean          NaN  ...           NaN
+std           NaN  ...           NaN
+min           NaN  ...           NaN
+25%           NaN  ...           NaN
+50%           NaN  ...           NaN
+75%           NaN  ...           NaN
+max           NaN  ...           NaN
+
+[11 rows x 5 columns]
+
+==================================================
+DATASET: Sales
+Rows: 1005
+Columns: 9
+Column names: ['transaction_id', 'customer_id', 'product_id', 'store_id', 'transaction_date', 'quantity', 'unit_price', 'discount', 'payment_mode']
+
+Data types:
+transaction_id          str
+customer_id             str
+product_id              str
+store_id                str
+transaction_date        str
+quantity            float64
+unit_price          float64
+discount            float64
+payment_mode            str
+dtype: object
+
+Missing values:
+transaction_id      0
+customer_id         0
+product_id          1
+store_id            0
+transaction_date    1
+quantity            1
+unit_price          1
+discount            0
+payment_mode        1
+dtype: int64
+Duplicate rows: 5
+
+Statistical summary:
+       transaction_id  ... payment_mode
+count            1005  ...         1004
+unique           1000  ...            6
+top            T00011  ...  Net Banking
+freq                2  ...          209
+mean              NaN  ...          NaN
+std               NaN  ...          NaN
+min               NaN  ...          NaN
+25%               NaN  ...          NaN
+50%               NaN  ...          NaN
+75%               NaN  ...          NaN
+max               NaN  ...          NaN
+
+[11 rows x 9 columns]
+
+==================================================
+DATASET: Stores
+Rows: 16
+Columns: 5
+Column names: ['store_id', 'store_name', 'city', 'state', 'store_manager']
+
+Data types:
+store_id         str
+store_name       str
+city             str
+state            str
+store_manager    str
+dtype: object
+
+Missing values:
+store_id         0
+store_name       0
+city             0
+state            0
+store_manager    1
+dtype: int64
+Duplicate rows: 1
+
+Statistical summary:
+       store_id  ... store_manager
+count        16  ...            15
+unique       15  ...             6
+top        S004  ...         Meena
+freq          2  ...             4
+
+[4 rows x 5 columns]
